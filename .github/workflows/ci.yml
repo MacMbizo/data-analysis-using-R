@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  pull_request:
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    container: rocker/tidyverse:4.5
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: Rscript analysis.R
+      - name: The results must match the published ones
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          git diff --exit-code docs/results.txt

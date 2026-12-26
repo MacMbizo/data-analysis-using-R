@@ -1,0 +1,16 @@
+Songs: 29,389 (1,124 number ones), 1958-08-02 to 2021-05-29
+Without a cheerfulness score, left out: 11% of number ones, 18% of the others
+
+Mean valence: number ones 0.622, others 0.601
+Difference: 0.021 (95% interval 0.006 to 0.037), p = 0.008, effect size d = 0.09
+Comparing songs from the same year: 0.004 (95% interval -0.010 to 0.019), p = 0.57
+
+Decade  Number ones  Others  Difference  95% interval       p
+1950s            24     581      -0.044  -0.144 to +0.056  0.3738
+1960s           181    5041      +0.028  -0.004 to +0.060  0.0894
+1970s           224    3986      +0.018  -0.015 to +0.051  0.2827
+1980s           205    3299      -0.062  -0.101 to -0.024  0.0016
+1990s           127    2678      -0.045  -0.093 to +0.003  0.0668
+2000s           120    3003      +0.058  +0.019 to +0.098  0.0042
+2010s           109    4066      +0.075  +0.033 to +0.116  0.0005
+2020s            13     567      +0.103  -0.045 to +0.251  0.1573

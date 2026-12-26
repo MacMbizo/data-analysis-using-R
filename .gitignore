@@ -1,0 +1,13 @@
+# Downloaded data
+/data/
+
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+Rplots.pdf
+
+# Private notes
+/HANDOFF.md
+/CLAUDE.md
+/AGENTS.md
